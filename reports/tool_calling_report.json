@@ -1,0 +1,1523 @@
+{
+  "summary": {
+    "total_tests": 105,
+    "models_tested": 7,
+    "timestamp": "2025-10-22T14:11:47.665049",
+    "overall_success_rate": 76.19047619047619
+  },
+  "by_model": {
+    "qwen2.5:0.5b": {
+      "total_tests": 15,
+      "success_count": 11,
+      "success_rate": 73.33333333333333,
+      "avg_latency_ms": 498.5198497772217,
+      "avg_tool_accuracy": 73.33333333333333,
+      "avg_param_accuracy": 57.77777777777777,
+      "errors": [
+        "No tool calls found in response",
+        "No tool calls found in response",
+        "No tool calls found in response"
+      ]
+    },
+    "claude-haiku-4-5-20251001": {
+      "total_tests": 15,
+      "success_count": 11,
+      "success_rate": 73.33333333333333,
+      "avg_latency_ms": 1358.4251880645752,
+      "avg_tool_accuracy": 73.33333333333333,
+      "avg_param_accuracy": 63.33333333333333,
+      "errors": [
+        "No tool call generated",
+        "No tool call generated",
+        "No tool call generated",
+        "No tool call generated"
+      ]
+    },
+    "claude-sonnet-4-5-20250929": {
+      "total_tests": 15,
+      "success_count": 12,
+      "success_rate": 80.0,
+      "avg_latency_ms": 2964.027134577433,
+      "avg_tool_accuracy": 80.0,
+      "avg_param_accuracy": 70.0,
+      "errors": [
+        "No tool call generated",
+        "No tool call generated",
+        "No tool call generated"
+      ]
+    },
+    "gemini-2.5-flash-lite": {
+      "total_tests": 15,
+      "success_count": 11,
+      "success_rate": 73.33333333333333,
+      "avg_latency_ms": 675.7961908976237,
+      "avg_tool_accuracy": 73.33333333333333,
+      "avg_param_accuracy": 67.77777777777777,
+      "errors": [
+        "No function call generated",
+        "No function call generated",
+        "No function call generated",
+        "No function call generated"
+      ]
+    },
+    "gemini-2.5-pro": {
+      "total_tests": 15,
+      "success_count": 12,
+      "success_rate": 80.0,
+      "avg_latency_ms": 3665.2608076731362,
+      "avg_tool_accuracy": 80.0,
+      "avg_param_accuracy": 60.0,
+      "errors": [
+        "No function call generated",
+        "No function call generated",
+        "No function call generated"
+      ]
+    },
+    "gpt-5-2025-08-07": {
+      "total_tests": 15,
+      "success_count": 9,
+      "success_rate": 60.0,
+      "avg_latency_ms": 6568.888282775879,
+      "avg_tool_accuracy": 60.0,
+      "avg_param_accuracy": 55.55555555555556,
+      "errors": [
+        "No tool call generated",
+        "No tool call generated",
+        "No tool call generated",
+        "No tool call generated",
+        "No tool call generated",
+        "No tool call generated"
+      ]
+    },
+    "qwen3:latest": {
+      "total_tests": 15,
+      "success_count": 14,
+      "success_rate": 93.33333333333333,
+      "avg_latency_ms": 7195.3460693359375,
+      "avg_tool_accuracy": 93.33333333333333,
+      "avg_param_accuracy": 85.55555555555556,
+      "errors": [
+        "No tool calls found in response"
+      ]
+    }
+  },
+  "by_category": {
+    "simple": {
+      "total": 91,
+      "success_rate": 86.81318681318682
+    },
+    "edge_case": {
+      "total": 14,
+      "success_rate": 7.142857142857142
+    }
+  },
+  "detailed_results": [
+    {
+      "test_id": "simple_01",
+      "model": "qwen2.5:0.5b",
+      "success": true,
+      "tool_selected": "get_weather",
+      "params": {
+        "location": "Paris",
+        "units": "fahrenheit"
+      },
+      "latency_ms": 1472.9516506195068,
+      "tool_accuracy": 1.0,
+      "param_accuracy": 1.0,
+      "error": null
+    },
+    {
+      "test_id": "simple_02",
+      "model": "qwen2.5:0.5b",
+      "success": true,
+      "tool_selected": "calculate",
+      "params": {
+        "expression": "157 * 89"
+      },
+      "latency_ms": 264.27602767944336,
+      "tool_accuracy": 1.0,
+      "param_accuracy": 1.0,
+      "error": null
+    },
+    {
+      "test_id": "simple_03",
+      "model": "qwen2.5:0.5b",
+      "success": true,
+      "tool_selected": "get_stock_price",
+      "params": {
+        "symbol": "AAPL"
+      },
+      "latency_ms": 240.4799461364746,
+      "tool_accuracy": 1.0,
+      "param_accuracy": 1.0,
+      "error": null
+    },
+    {
+      "test_id": "simple_04",
+      "model": "qwen2.5:0.5b",
+      "success": true,
+      "tool_selected": "search_database",
+      "params": {
+        "query": "John"
+      },
+      "latency_ms": 232.0101261138916,
+      "tool_accuracy": 1.0,
+      "param_accuracy": 1.0,
+      "error": null
+    },
+    {
+      "test_id": "simple_05",
+      "model": "qwen2.5:0.5b",
+      "success": true,
+      "tool_selected": "translate_text",
+      "params": {
+        "source_language": "en",
+        "target_language": "es",
+        "text": "hello world"
+      },
+      "latency_ms": 307.7738285064697,
+      "tool_accuracy": 1.0,
+      "param_accuracy": 0.5,
+      "error": null
+    },
+    {
+      "test_id": "medium_01",
+      "model": "qwen2.5:0.5b",
+      "success": true,
+      "tool_selected": "get_weather",
+      "params": {
+        "location": "Tokyo",
+        "units": "fahrenheit"
+      },
+      "latency_ms": 273.59509468078613,
+      "tool_accuracy": 1.0,
+      "param_accuracy": 1.0,
+      "error": null
+    },
+    {
+      "test_id": "medium_02",
+      "model": "qwen2.5:0.5b",
+      "success": true,
+      "tool_selected": "search_database",
+      "params": {
+        "query": "john AND age > 25 LIMIT 10"
+      },
+      "latency_ms": 282.43303298950195,
+      "tool_accuracy": 1.0,
+      "param_accuracy": 0.5,
+      "error": null
+    },
+    {
+      "test_id": "medium_03",
+      "model": "qwen2.5:0.5b",
+      "success": true,
+      "tool_selected": "send_email",
+      "params": {
+        "body": "I will be submitting the Weekly Report for my work on Monday.",
+        "subject": "Weekly Report",
+        "to": "boss@company.com"
+      },
+      "latency_ms": 364.69006538391113,
+      "tool_accuracy": 1.0,
+      "param_accuracy": 0.6666666666666666,
+      "error": null
+    },
+    {
+      "test_id": "medium_04",
+      "model": "qwen2.5:0.5b",
+      "success": true,
+      "tool_selected": "book_appointment",
+      "params": {
+        "date": "next Monday",
+        "service": "dentist service",
+        "time": "2 PM"
+      },
+      "latency_ms": 307.04689025878906,
+      "tool_accuracy": 1.0,
+      "param_accuracy": 1.0,
+      "error": null
+    },
+    {
+      "test_id": "medium_05",
+      "model": "qwen2.5:0.5b",
+      "success": false,
+      "tool_selected": "get_weather",
+      "params": {
+        "location": "Sydney",
+        "units": "fahrenheit"
+      },
+      "latency_ms": 382.4939727783203,
+      "tool_accuracy": 0.0,
+      "param_accuracy": 0.0,
+      "error": null
+    },
+    {
+      "test_id": "hard_01",
+      "model": "qwen2.5:0.5b",
+      "success": false,
+      "tool_selected": null,
+      "params": {},
+      "latency_ms": 640.9289836883545,
+      "tool_accuracy": 0.0,
+      "param_accuracy": 0.0,
+      "error": "No tool calls found in response"
+    },
+    {
+      "test_id": "hard_02",
+      "model": "qwen2.5:0.5b",
+      "success": true,
+      "tool_selected": "calculate",
+      "params": {
+        "expression": "3.14 * (radius)^2"
+      },
+      "latency_ms": 265.153169631958,
+      "tool_accuracy": 1.0,
+      "param_accuracy": 0.0,
+      "error": null
+    },
+    {
+      "test_id": "hard_03",
+      "model": "qwen2.5:0.5b",
+      "success": false,
+      "tool_selected": null,
+      "params": {},
+      "latency_ms": 1206.115961074829,
+      "tool_accuracy": 0.0,
+      "param_accuracy": 0.0,
+      "error": "No tool calls found in response"
+    },
+    {
+      "test_id": "hard_04",
+      "model": "qwen2.5:0.5b",
+      "success": true,
+      "tool_selected": "get_stock_price",
+      "params": {
+        "symbol": "TSLA"
+      },
+      "latency_ms": 243.60084533691406,
+      "tool_accuracy": 1.0,
+      "param_accuracy": 1.0,
+      "error": null
+    },
+    {
+      "test_id": "hard_05",
+      "model": "qwen2.5:0.5b",
+      "success": false,
+      "tool_selected": null,
+      "params": {},
+      "latency_ms": 994.2481517791748,
+      "tool_accuracy": 0.0,
+      "param_accuracy": 0.0,
+      "error": "No tool calls found in response"
+    },
+    {
+      "test_id": "simple_01",
+      "model": "gpt-5-2025-08-07",
+      "success": true,
+      "tool_selected": "get_weather",
+      "params": {
+        "location": "Paris",
+        "units": "celsius"
+      },
+      "latency_ms": 3753.0510425567627,
+      "tool_accuracy": 1.0,
+      "param_accuracy": 1.0,
+      "error": null
+    },
+    {
+      "test_id": "simple_02",
+      "model": "gpt-5-2025-08-07",
+      "success": false,
+      "tool_selected": null,
+      "params": {},
+      "latency_ms": 2444.8208808898926,
+      "tool_accuracy": 0.0,
+      "param_accuracy": 0.0,
+      "error": "No tool call generated"
+    },
+    {
+      "test_id": "simple_03",
+      "model": "gpt-5-2025-08-07",
+      "success": true,
+      "tool_selected": "get_stock_price",
+      "params": {
+        "symbol": "AAPL"
+      },
+      "latency_ms": 2591.4180278778076,
+      "tool_accuracy": 1.0,
+      "param_accuracy": 1.0,
+      "error": null
+    },
+    {
+      "test_id": "simple_04",
+      "model": "gpt-5-2025-08-07",
+      "success": true,
+      "tool_selected": "search_database",
+      "params": {
+        "query": "users named John",
+        "limit": 10
+      },
+      "latency_ms": 6585.348844528198,
+      "tool_accuracy": 1.0,
+      "param_accuracy": 1.0,
+      "error": null
+    },
+    {
+      "test_id": "simple_05",
+      "model": "gpt-5-2025-08-07",
+      "success": false,
+      "tool_selected": null,
+      "params": {},
+      "latency_ms": 3876.1417865753174,
+      "tool_accuracy": 0.0,
+      "param_accuracy": 0.0,
+      "error": "No tool call generated"
+    },
+    {
+      "test_id": "medium_01",
+      "model": "gpt-5-2025-08-07",
+      "success": true,
+      "tool_selected": "get_weather",
+      "params": {
+        "location": "Tokyo",
+        "units": "fahrenheit"
+      },
+      "latency_ms": 2127.791166305542,
+      "tool_accuracy": 1.0,
+      "param_accuracy": 1.0,
+      "error": null
+    },
+    {
+      "test_id": "medium_02",
+      "model": "gpt-5-2025-08-07",
+      "success": true,
+      "tool_selected": "search_database",
+      "params": {
+        "query": "users where name = 'John' and age > 25",
+        "limit": 10
+      },
+      "latency_ms": 5425.112009048462,
+      "tool_accuracy": 1.0,
+      "param_accuracy": 1.0,
+      "error": null
+    },
+    {
+      "test_id": "medium_03",
+      "model": "gpt-5-2025-08-07",
+      "success": true,
+      "tool_selected": "send_email",
+      "params": {
+        "to": "boss@company.com",
+        "subject": "Weekly Report",
+        "body": "I'll submit it by Friday."
+      },
+      "latency_ms": 7296.751976013184,
+      "tool_accuracy": 1.0,
+      "param_accuracy": 1.0,
+      "error": null
+    },
+    {
+      "test_id": "medium_04",
+      "model": "gpt-5-2025-08-07",
+      "success": true,
+      "tool_selected": "book_appointment",
+      "params": {
+        "service": "Dentist appointment",
+        "date": "2025-10-27",
+        "time": "14:00"
+      },
+      "latency_ms": 10808.949947357178,
+      "tool_accuracy": 1.0,
+      "param_accuracy": 0.3333333333333333,
+      "error": null
+    },
+    {
+      "test_id": "medium_05",
+      "model": "gpt-5-2025-08-07",
+      "success": true,
+      "tool_selected": "calculate",
+      "params": {
+        "expression": "sqrt(12345)"
+      },
+      "latency_ms": 6561.306953430176,
+      "tool_accuracy": 1.0,
+      "param_accuracy": 1.0,
+      "error": null
+    },
+    {
+      "test_id": "hard_01",
+      "model": "gpt-5-2025-08-07",
+      "success": false,
+      "tool_selected": null,
+      "params": {},
+      "latency_ms": 5655.012130737305,
+      "tool_accuracy": 0.0,
+      "param_accuracy": 0.0,
+      "error": "No tool call generated"
+    },
+    {
+      "test_id": "hard_02",
+      "model": "gpt-5-2025-08-07",
+      "success": false,
+      "tool_selected": null,
+      "params": {},
+      "latency_ms": 3121.670961380005,
+      "tool_accuracy": 0.0,
+      "param_accuracy": 0.0,
+      "error": "No tool call generated"
+    },
+    {
+      "test_id": "hard_03",
+      "model": "gpt-5-2025-08-07",
+      "success": false,
+      "tool_selected": null,
+      "params": {},
+      "latency_ms": 12053.526878356934,
+      "tool_accuracy": 0.0,
+      "param_accuracy": 0.0,
+      "error": "No tool call generated"
+    },
+    {
+      "test_id": "hard_04",
+      "model": "gpt-5-2025-08-07",
+      "success": true,
+      "tool_selected": "get_stock_price",
+      "params": {
+        "symbol": "TSLA"
+      },
+      "latency_ms": 4749.361753463745,
+      "tool_accuracy": 1.0,
+      "param_accuracy": 1.0,
+      "error": null
+    },
+    {
+      "test_id": "hard_05",
+      "model": "gpt-5-2025-08-07",
+      "success": false,
+      "tool_selected": null,
+      "params": {},
+      "latency_ms": 21483.059883117676,
+      "tool_accuracy": 0.0,
+      "param_accuracy": 0.0,
+      "error": "No tool call generated"
+    },
+    {
+      "test_id": "simple_01",
+      "model": "qwen3:latest",
+      "success": true,
+      "tool_selected": "get_weather",
+      "params": {
+        "location": "Paris",
+        "units": "celsius"
+      },
+      "latency_ms": 7737.912893295288,
+      "tool_accuracy": 1.0,
+      "param_accuracy": 1.0,
+      "error": null
+    },
+    {
+      "test_id": "simple_02",
+      "model": "qwen3:latest",
+      "success": true,
+      "tool_selected": "calculate",
+      "params": {
+        "expression": "157 * 89"
+      },
+      "latency_ms": 4024.8889923095703,
+      "tool_accuracy": 1.0,
+      "param_accuracy": 1.0,
+      "error": null
+    },
+    {
+      "test_id": "simple_03",
+      "model": "qwen3:latest",
+      "success": true,
+      "tool_selected": "get_stock_price",
+      "params": {
+        "symbol": "AAPL"
+      },
+      "latency_ms": 4375.677108764648,
+      "tool_accuracy": 1.0,
+      "param_accuracy": 1.0,
+      "error": null
+    },
+    {
+      "test_id": "simple_04",
+      "model": "qwen3:latest",
+      "success": true,
+      "tool_selected": "search_database",
+      "params": {
+        "query": "John"
+      },
+      "latency_ms": 6073.486089706421,
+      "tool_accuracy": 1.0,
+      "param_accuracy": 1.0,
+      "error": null
+    },
+    {
+      "test_id": "simple_05",
+      "model": "qwen3:latest",
+      "success": true,
+      "tool_selected": "translate_text",
+      "params": {
+        "target_language": "es",
+        "text": "hello world"
+      },
+      "latency_ms": 7069.697141647339,
+      "tool_accuracy": 1.0,
+      "param_accuracy": 0.5,
+      "error": null
+    },
+    {
+      "test_id": "medium_01",
+      "model": "qwen3:latest",
+      "success": true,
+      "tool_selected": "get_weather",
+      "params": {
+        "location": "Tokyo",
+        "units": "fahrenheit"
+      },
+      "latency_ms": 3755.2649974823,
+      "tool_accuracy": 1.0,
+      "param_accuracy": 1.0,
+      "error": null
+    },
+    {
+      "test_id": "medium_02",
+      "model": "qwen3:latest",
+      "success": true,
+      "tool_selected": "search_database",
+      "params": {
+        "filters": {
+          "age": {
+            "$gt": 25
+          }
+        },
+        "limit": 10,
+        "query": "John"
+      },
+      "latency_ms": 4127.894878387451,
+      "tool_accuracy": 1.0,
+      "param_accuracy": 1.0,
+      "error": null
+    },
+    {
+      "test_id": "medium_03",
+      "model": "qwen3:latest",
+      "success": true,
+      "tool_selected": "send_email",
+      "params": {
+        "body": "I'll submit it by Friday",
+        "subject": "Weekly Report",
+        "to": "boss@company.com"
+      },
+      "latency_ms": 4110.248804092407,
+      "tool_accuracy": 1.0,
+      "param_accuracy": 1.0,
+      "error": null
+    },
+    {
+      "test_id": "medium_04",
+      "model": "qwen3:latest",
+      "success": true,
+      "tool_selected": "book_appointment",
+      "params": {
+        "date": "2023-11-06",
+        "service": "dentist",
+        "time": "14:00"
+      },
+      "latency_ms": 6227.320671081543,
+      "tool_accuracy": 1.0,
+      "param_accuracy": 0.3333333333333333,
+      "error": null
+    },
+    {
+      "test_id": "medium_05",
+      "model": "qwen3:latest",
+      "success": true,
+      "tool_selected": "calculate",
+      "params": {
+        "expression": "sqrt(12345)"
+      },
+      "latency_ms": 7977.248191833496,
+      "tool_accuracy": 1.0,
+      "param_accuracy": 1.0,
+      "error": null
+    },
+    {
+      "test_id": "hard_01",
+      "model": "qwen3:latest",
+      "success": false,
+      "tool_selected": null,
+      "params": {},
+      "latency_ms": 3322.3469257354736,
+      "tool_accuracy": 0.0,
+      "param_accuracy": 0.0,
+      "error": "No tool calls found in response"
+    },
+    {
+      "test_id": "hard_02",
+      "model": "qwen3:latest",
+      "success": true,
+      "tool_selected": "calculate",
+      "params": {
+        "expression": "pi * 5^2"
+      },
+      "latency_ms": 10319.352149963379,
+      "tool_accuracy": 1.0,
+      "param_accuracy": 1.0,
+      "error": null
+    },
+    {
+      "test_id": "hard_03",
+      "model": "qwen3:latest",
+      "success": true,
+      "tool_selected": "send_email",
+      "params": {
+        "body": "This is a reminder about our meeting tomorrow.",
+        "subject": "Meeting Reminder",
+        "to": "john"
+      },
+      "latency_ms": 9038.726091384888,
+      "tool_accuracy": 1.0,
+      "param_accuracy": 1.0,
+      "error": null
+    },
+    {
+      "test_id": "hard_04",
+      "model": "qwen3:latest",
+      "success": true,
+      "tool_selected": "get_stock_price",
+      "params": {
+        "symbol": "TSLA"
+      },
+      "latency_ms": 4653.374910354614,
+      "tool_accuracy": 1.0,
+      "param_accuracy": 1.0,
+      "error": null
+    },
+    {
+      "test_id": "hard_05",
+      "model": "qwen3:latest",
+      "success": true,
+      "tool_selected": "search_database",
+      "params": {
+        "filters": {
+          "product": "X",
+          "purchase_date": "last month"
+        },
+        "query": "customers who bought product X"
+      },
+      "latency_ms": 25116.751194000244,
+      "tool_accuracy": 1.0,
+      "param_accuracy": 1.0,
+      "error": null
+    },
+    {
+      "test_id": "simple_01",
+      "model": "gemini-2.5-flash-lite",
+      "success": true,
+      "tool_selected": "get_weather",
+      "params": {
+        "location": "Paris"
+      },
+      "latency_ms": 947.7169513702393,
+      "tool_accuracy": 1.0,
+      "param_accuracy": 1.0,
+      "error": null
+    },
+    {
+      "test_id": "simple_02",
+      "model": "gemini-2.5-flash-lite",
+      "success": true,
+      "tool_selected": "calculate",
+      "params": {
+        "expression": "157 * 89"
+      },
+      "latency_ms": 729.7952175140381,
+      "tool_accuracy": 1.0,
+      "param_accuracy": 1.0,
+      "error": null
+    },
+    {
+      "test_id": "simple_03",
+      "model": "gemini-2.5-flash-lite",
+      "success": true,
+      "tool_selected": "get_stock_price",
+      "params": {
+        "symbol": "AAPL"
+      },
+      "latency_ms": 555.3972721099854,
+      "tool_accuracy": 1.0,
+      "param_accuracy": 1.0,
+      "error": null
+    },
+    {
+      "test_id": "simple_04",
+      "model": "gemini-2.5-flash-lite",
+      "success": true,
+      "tool_selected": "search_database",
+      "params": {
+        "query": "users named John"
+      },
+      "latency_ms": 493.95084381103516,
+      "tool_accuracy": 1.0,
+      "param_accuracy": 1.0,
+      "error": null
+    },
+    {
+      "test_id": "simple_05",
+      "model": "gemini-2.5-flash-lite",
+      "success": true,
+      "tool_selected": "translate_text",
+      "params": {
+        "target_language": "es",
+        "source_language": "en",
+        "text": "hello world"
+      },
+      "latency_ms": 602.7388572692871,
+      "tool_accuracy": 1.0,
+      "param_accuracy": 0.5,
+      "error": null
+    },
+    {
+      "test_id": "medium_01",
+      "model": "gemini-2.5-flash-lite",
+      "success": true,
+      "tool_selected": "get_weather",
+      "params": {
+        "units": "fahrenheit",
+        "location": "Tokyo"
+      },
+      "latency_ms": 619.9100017547607,
+      "tool_accuracy": 1.0,
+      "param_accuracy": 1.0,
+      "error": null
+    },
+    {
+      "test_id": "medium_02",
+      "model": "gemini-2.5-flash-lite",
+      "success": true,
+      "tool_selected": "search_database",
+      "params": {
+        "limit": 10,
+        "query": "John",
+        "filters": {
+          "age": {
+            "gt": 25
+          }
+        }
+      },
+      "latency_ms": 637.7129554748535,
+      "tool_accuracy": 1.0,
+      "param_accuracy": 1.0,
+      "error": null
+    },
+    {
+      "test_id": "medium_03",
+      "model": "gemini-2.5-flash-lite",
+      "success": true,
+      "tool_selected": "send_email",
+      "params": {
+        "body": "Hi,\nI'll submit the weekly report by Friday.\nThanks",
+        "subject": "Weekly Report",
+        "to": "boss@company.com"
+      },
+      "latency_ms": 716.5629863739014,
+      "tool_accuracy": 1.0,
+      "param_accuracy": 0.6666666666666666,
+      "error": null
+    },
+    {
+      "test_id": "medium_04",
+      "model": "gemini-2.5-flash-lite",
+      "success": false,
+      "tool_selected": null,
+      "params": {},
+      "latency_ms": 604.4938564300537,
+      "tool_accuracy": 0.0,
+      "param_accuracy": 0.0,
+      "error": "No function call generated"
+    },
+    {
+      "test_id": "medium_05",
+      "model": "gemini-2.5-flash-lite",
+      "success": true,
+      "tool_selected": "calculate",
+      "params": {
+        "expression": "sqrt(12345)"
+      },
+      "latency_ms": 568.256139755249,
+      "tool_accuracy": 1.0,
+      "param_accuracy": 1.0,
+      "error": null
+    },
+    {
+      "test_id": "hard_01",
+      "model": "gemini-2.5-flash-lite",
+      "success": false,
+      "tool_selected": null,
+      "params": {},
+      "latency_ms": 774.101734161377,
+      "tool_accuracy": 0.0,
+      "param_accuracy": 0.0,
+      "error": "No function call generated"
+    },
+    {
+      "test_id": "hard_02",
+      "model": "gemini-2.5-flash-lite",
+      "success": false,
+      "tool_selected": null,
+      "params": {},
+      "latency_ms": 1030.066967010498,
+      "tool_accuracy": 0.0,
+      "param_accuracy": 0.0,
+      "error": "No function call generated"
+    },
+    {
+      "test_id": "hard_03",
+      "model": "gemini-2.5-flash-lite",
+      "success": false,
+      "tool_selected": null,
+      "params": {},
+      "latency_ms": 714.4761085510254,
+      "tool_accuracy": 0.0,
+      "param_accuracy": 0.0,
+      "error": "No function call generated"
+    },
+    {
+      "test_id": "hard_04",
+      "model": "gemini-2.5-flash-lite",
+      "success": true,
+      "tool_selected": "get_stock_price",
+      "params": {
+        "symbol": "TSLA"
+      },
+      "latency_ms": 544.5380210876465,
+      "tool_accuracy": 1.0,
+      "param_accuracy": 1.0,
+      "error": null
+    },
+    {
+      "test_id": "hard_05",
+      "model": "gemini-2.5-flash-lite",
+      "success": true,
+      "tool_selected": "search_database",
+      "params": {
+        "filters": {
+          "bought_date": {
+            "last_month": true
+          }
+        },
+        "query": "customers who bought product X"
+      },
+      "latency_ms": 597.2249507904053,
+      "tool_accuracy": 1.0,
+      "param_accuracy": 1.0,
+      "error": null
+    },
+    {
+      "test_id": "simple_01",
+      "model": "gemini-2.5-pro",
+      "success": true,
+      "tool_selected": "get_weather",
+      "params": {
+        "location": "Paris"
+      },
+      "latency_ms": 2981.6880226135254,
+      "tool_accuracy": 1.0,
+      "param_accuracy": 1.0,
+      "error": null
+    },
+    {
+      "test_id": "simple_02",
+      "model": "gemini-2.5-pro",
+      "success": true,
+      "tool_selected": "calculate",
+      "params": {
+        "expression": "157 * 89"
+      },
+      "latency_ms": 3393.357992172241,
+      "tool_accuracy": 1.0,
+      "param_accuracy": 1.0,
+      "error": null
+    },
+    {
+      "test_id": "simple_03",
+      "model": "gemini-2.5-pro",
+      "success": true,
+      "tool_selected": "get_stock_price",
+      "params": {
+        "symbol": "AAPL"
+      },
+      "latency_ms": 2453.505754470825,
+      "tool_accuracy": 1.0,
+      "param_accuracy": 1.0,
+      "error": null
+    },
+    {
+      "test_id": "simple_04",
+      "model": "gemini-2.5-pro",
+      "success": true,
+      "tool_selected": "search_database",
+      "params": {
+        "filters": {
+          "name": "John"
+        },
+        "query": "users"
+      },
+      "latency_ms": 3781.5299034118652,
+      "tool_accuracy": 1.0,
+      "param_accuracy": 0.0,
+      "error": null
+    },
+    {
+      "test_id": "simple_05",
+      "model": "gemini-2.5-pro",
+      "success": true,
+      "tool_selected": "translate_text",
+      "params": {
+        "target_language": "es",
+        "text": "hello world"
+      },
+      "latency_ms": 4893.394947052002,
+      "tool_accuracy": 1.0,
+      "param_accuracy": 0.5,
+      "error": null
+    },
+    {
+      "test_id": "medium_01",
+      "model": "gemini-2.5-pro",
+      "success": true,
+      "tool_selected": "get_weather",
+      "params": {
+        "location": "Tokyo",
+        "units": "fahrenheit"
+      },
+      "latency_ms": 2504.4198036193848,
+      "tool_accuracy": 1.0,
+      "param_accuracy": 1.0,
+      "error": null
+    },
+    {
+      "test_id": "medium_02",
+      "model": "gemini-2.5-pro",
+      "success": true,
+      "tool_selected": "search_database",
+      "params": {
+        "filters": {
+          "name": "John",
+          "age_gt": 25
+        },
+        "limit": 10,
+        "query": "users"
+      },
+      "latency_ms": 4204.056024551392,
+      "tool_accuracy": 1.0,
+      "param_accuracy": 0.5,
+      "error": null
+    },
+    {
+      "test_id": "medium_03",
+      "model": "gemini-2.5-pro",
+      "success": true,
+      "tool_selected": "send_email",
+      "params": {
+        "to": "boss@company.com",
+        "body": "I'll submit it by Friday",
+        "subject": "Weekly Report"
+      },
+      "latency_ms": 3442.6512718200684,
+      "tool_accuracy": 1.0,
+      "param_accuracy": 1.0,
+      "error": null
+    },
+    {
+      "test_id": "medium_04",
+      "model": "gemini-2.5-pro",
+      "success": false,
+      "tool_selected": null,
+      "params": {},
+      "latency_ms": 4155.848264694214,
+      "tool_accuracy": 0.0,
+      "param_accuracy": 0.0,
+      "error": "No function call generated"
+    },
+    {
+      "test_id": "medium_05",
+      "model": "gemini-2.5-pro",
+      "success": true,
+      "tool_selected": "calculate",
+      "params": {
+        "expression": "sqrt(12345)"
+      },
+      "latency_ms": 3376.415967941284,
+      "tool_accuracy": 1.0,
+      "param_accuracy": 1.0,
+      "error": null
+    },
+    {
+      "test_id": "hard_01",
+      "model": "gemini-2.5-pro",
+      "success": false,
+      "tool_selected": null,
+      "params": {},
+      "latency_ms": 2873.607397079468,
+      "tool_accuracy": 0.0,
+      "param_accuracy": 0.0,
+      "error": "No function call generated"
+    },
+    {
+      "test_id": "hard_02",
+      "model": "gemini-2.5-pro",
+      "success": true,
+      "tool_selected": "calculate",
+      "params": {
+        "expression": "pi * 5^2"
+      },
+      "latency_ms": 6462.154150009155,
+      "tool_accuracy": 1.0,
+      "param_accuracy": 1.0,
+      "error": null
+    },
+    {
+      "test_id": "hard_03",
+      "model": "gemini-2.5-pro",
+      "success": false,
+      "tool_selected": null,
+      "params": {},
+      "latency_ms": 3686.64288520813,
+      "tool_accuracy": 0.0,
+      "param_accuracy": 0.0,
+      "error": "No function call generated"
+    },
+    {
+      "test_id": "hard_04",
+      "model": "gemini-2.5-pro",
+      "success": true,
+      "tool_selected": "get_stock_price",
+      "params": {
+        "symbol": "TSLA"
+      },
+      "latency_ms": 2972.2647666931152,
+      "tool_accuracy": 1.0,
+      "param_accuracy": 1.0,
+      "error": null
+    },
+    {
+      "test_id": "hard_05",
+      "model": "gemini-2.5-pro",
+      "success": true,
+      "tool_selected": "search_database",
+      "params": {
+        "filters": {
+          "product": "X",
+          "purchase_date": "last month"
+        },
+        "query": "customers"
+      },
+      "latency_ms": 3797.374963760376,
+      "tool_accuracy": 1.0,
+      "param_accuracy": 0.0,
+      "error": null
+    },
+    {
+      "test_id": "simple_01",
+      "model": "claude-haiku-4-5-20251001",
+      "success": true,
+      "tool_selected": "get_weather",
+      "params": {
+        "location": "Paris"
+      },
+      "latency_ms": 1088.2477760314941,
+      "tool_accuracy": 1.0,
+      "param_accuracy": 1.0,
+      "error": null
+    },
+    {
+      "test_id": "simple_02",
+      "model": "claude-haiku-4-5-20251001",
+      "success": true,
+      "tool_selected": "calculate",
+      "params": {
+        "expression": "157 * 89"
+      },
+      "latency_ms": 1145.873785018921,
+      "tool_accuracy": 1.0,
+      "param_accuracy": 1.0,
+      "error": null
+    },
+    {
+      "test_id": "simple_03",
+      "model": "claude-haiku-4-5-20251001",
+      "success": true,
+      "tool_selected": "get_stock_price",
+      "params": {
+        "symbol": "AAPL"
+      },
+      "latency_ms": 1559.2970848083496,
+      "tool_accuracy": 1.0,
+      "param_accuracy": 1.0,
+      "error": null
+    },
+    {
+      "test_id": "simple_04",
+      "model": "claude-haiku-4-5-20251001",
+      "success": true,
+      "tool_selected": "search_database",
+      "params": {
+        "query": "John"
+      },
+      "latency_ms": 1387.024164199829,
+      "tool_accuracy": 1.0,
+      "param_accuracy": 1.0,
+      "error": null
+    },
+    {
+      "test_id": "simple_05",
+      "model": "claude-haiku-4-5-20251001",
+      "success": true,
+      "tool_selected": "translate_text",
+      "params": {
+        "text": "hello world",
+        "target_language": "es"
+      },
+      "latency_ms": 1245.5689907073975,
+      "tool_accuracy": 1.0,
+      "param_accuracy": 0.5,
+      "error": null
+    },
+    {
+      "test_id": "medium_01",
+      "model": "claude-haiku-4-5-20251001",
+      "success": true,
+      "tool_selected": "get_weather",
+      "params": {
+        "location": "Tokyo",
+        "units": "fahrenheit"
+      },
+      "latency_ms": 1327.0831108093262,
+      "tool_accuracy": 1.0,
+      "param_accuracy": 1.0,
+      "error": null
+    },
+    {
+      "test_id": "medium_02",
+      "model": "claude-haiku-4-5-20251001",
+      "success": true,
+      "tool_selected": "search_database",
+      "params": {
+        "query": "John",
+        "filters": {
+          "age": {
+            "$gt": 25
+          }
+        },
+        "limit": 10
+      },
+      "latency_ms": 1216.581106185913,
+      "tool_accuracy": 1.0,
+      "param_accuracy": 1.0,
+      "error": null
+    },
+    {
+      "test_id": "medium_03",
+      "model": "claude-haiku-4-5-20251001",
+      "success": true,
+      "tool_selected": "send_email",
+      "params": {
+        "to": "boss@company.com",
+        "subject": "Weekly Report",
+        "body": "I'll submit it by Friday"
+      },
+      "latency_ms": 1309.1421127319336,
+      "tool_accuracy": 1.0,
+      "param_accuracy": 1.0,
+      "error": null
+    },
+    {
+      "test_id": "medium_04",
+      "model": "claude-haiku-4-5-20251001",
+      "success": false,
+      "tool_selected": null,
+      "params": {},
+      "latency_ms": 1831.7391872406006,
+      "tool_accuracy": 0.0,
+      "param_accuracy": 0.0,
+      "error": "No tool call generated"
+    },
+    {
+      "test_id": "medium_05",
+      "model": "claude-haiku-4-5-20251001",
+      "success": true,
+      "tool_selected": "calculate",
+      "params": {
+        "expression": "sqrt(12345)"
+      },
+      "latency_ms": 939.5170211791992,
+      "tool_accuracy": 1.0,
+      "param_accuracy": 1.0,
+      "error": null
+    },
+    {
+      "test_id": "hard_01",
+      "model": "claude-haiku-4-5-20251001",
+      "success": false,
+      "tool_selected": null,
+      "params": {},
+      "latency_ms": 1261.0037326812744,
+      "tool_accuracy": 0.0,
+      "param_accuracy": 0.0,
+      "error": "No tool call generated"
+    },
+    {
+      "test_id": "hard_02",
+      "model": "claude-haiku-4-5-20251001",
+      "success": true,
+      "tool_selected": "calculate",
+      "params": {
+        "expression": "3.14159 * 5^2"
+      },
+      "latency_ms": 1555.8018684387207,
+      "tool_accuracy": 1.0,
+      "param_accuracy": 0.0,
+      "error": null
+    },
+    {
+      "test_id": "hard_03",
+      "model": "claude-haiku-4-5-20251001",
+      "success": false,
+      "tool_selected": null,
+      "params": {},
+      "latency_ms": 1681.5741062164307,
+      "tool_accuracy": 0.0,
+      "param_accuracy": 0.0,
+      "error": "No tool call generated"
+    },
+    {
+      "test_id": "hard_04",
+      "model": "claude-haiku-4-5-20251001",
+      "success": true,
+      "tool_selected": "get_stock_price",
+      "params": {
+        "symbol": "TSLA"
+      },
+      "latency_ms": 934.9429607391357,
+      "tool_accuracy": 1.0,
+      "param_accuracy": 1.0,
+      "error": null
+    },
+    {
+      "test_id": "hard_05",
+      "model": "claude-haiku-4-5-20251001",
+      "success": false,
+      "tool_selected": null,
+      "params": {},
+      "latency_ms": 1892.9808139801025,
+      "tool_accuracy": 0.0,
+      "param_accuracy": 0.0,
+      "error": "No tool call generated"
+    },
+    {
+      "test_id": "simple_01",
+      "model": "claude-sonnet-4-5-20250929",
+      "success": true,
+      "tool_selected": "get_weather",
+      "params": {
+        "location": "Paris"
+      },
+      "latency_ms": 2874.647855758667,
+      "tool_accuracy": 1.0,
+      "param_accuracy": 1.0,
+      "error": null
+    },
+    {
+      "test_id": "simple_02",
+      "model": "claude-sonnet-4-5-20250929",
+      "success": true,
+      "tool_selected": "calculate",
+      "params": {
+        "expression": "157 * 89"
+      },
+      "latency_ms": 2725.071907043457,
+      "tool_accuracy": 1.0,
+      "param_accuracy": 1.0,
+      "error": null
+    },
+    {
+      "test_id": "simple_03",
+      "model": "claude-sonnet-4-5-20250929",
+      "success": true,
+      "tool_selected": "get_stock_price",
+      "params": {
+        "symbol": "AAPL"
+      },
+      "latency_ms": 2304.6603202819824,
+      "tool_accuracy": 1.0,
+      "param_accuracy": 1.0,
+      "error": null
+    },
+    {
+      "test_id": "simple_04",
+      "model": "claude-sonnet-4-5-20250929",
+      "success": true,
+      "tool_selected": "search_database",
+      "params": {
+        "query": "John"
+      },
+      "latency_ms": 2685.750722885132,
+      "tool_accuracy": 1.0,
+      "param_accuracy": 1.0,
+      "error": null
+    },
+    {
+      "test_id": "simple_05",
+      "model": "claude-sonnet-4-5-20250929",
+      "success": true,
+      "tool_selected": "translate_text",
+      "params": {
+        "text": "hello world",
+        "target_language": "es"
+      },
+      "latency_ms": 2644.2840099334717,
+      "tool_accuracy": 1.0,
+      "param_accuracy": 0.5,
+      "error": null
+    },
+    {
+      "test_id": "medium_01",
+      "model": "claude-sonnet-4-5-20250929",
+      "success": true,
+      "tool_selected": "get_weather",
+      "params": {
+        "location": "Tokyo",
+        "units": "fahrenheit"
+      },
+      "latency_ms": 2715.7418727874756,
+      "tool_accuracy": 1.0,
+      "param_accuracy": 1.0,
+      "error": null
+    },
+    {
+      "test_id": "medium_02",
+      "model": "claude-sonnet-4-5-20250929",
+      "success": true,
+      "tool_selected": "search_database",
+      "params": {
+        "query": "John",
+        "filters": {
+          "age": {
+            "$gt": 25
+          }
+        },
+        "limit": 10
+      },
+      "latency_ms": 2980.894088745117,
+      "tool_accuracy": 1.0,
+      "param_accuracy": 1.0,
+      "error": null
+    },
+    {
+      "test_id": "medium_03",
+      "model": "claude-sonnet-4-5-20250929",
+      "success": true,
+      "tool_selected": "send_email",
+      "params": {
+        "to": "boss@company.com",
+        "subject": "Weekly Report",
+        "body": "I'll submit it by Friday"
+      },
+      "latency_ms": 2761.695146560669,
+      "tool_accuracy": 1.0,
+      "param_accuracy": 1.0,
+      "error": null
+    },
+    {
+      "test_id": "medium_04",
+      "model": "claude-sonnet-4-5-20250929",
+      "success": true,
+      "tool_selected": "book_appointment",
+      "params": {
+        "service": "dentist",
+        "date": "next Monday",
+        "time": "2 PM"
+      },
+      "latency_ms": 2976.8271446228027,
+      "tool_accuracy": 1.0,
+      "param_accuracy": 1.0,
+      "error": null
+    },
+    {
+      "test_id": "medium_05",
+      "model": "claude-sonnet-4-5-20250929",
+      "success": true,
+      "tool_selected": "calculate",
+      "params": {
+        "expression": "sqrt(12345)"
+      },
+      "latency_ms": 2583.6939811706543,
+      "tool_accuracy": 1.0,
+      "param_accuracy": 1.0,
+      "error": null
+    },
+    {
+      "test_id": "hard_01",
+      "model": "claude-sonnet-4-5-20250929",
+      "success": false,
+      "tool_selected": null,
+      "params": {},
+      "latency_ms": 3559.386968612671,
+      "tool_accuracy": 0.0,
+      "param_accuracy": 0.0,
+      "error": "No tool call generated"
+    },
+    {
+      "test_id": "hard_02",
+      "model": "claude-sonnet-4-5-20250929",
+      "success": true,
+      "tool_selected": "calculate",
+      "params": {
+        "expression": "3.14159265359 * 5 * 5"
+      },
+      "latency_ms": 2947.4098682403564,
+      "tool_accuracy": 1.0,
+      "param_accuracy": 0.0,
+      "error": null
+    },
+    {
+      "test_id": "hard_03",
+      "model": "claude-sonnet-4-5-20250929",
+      "success": false,
+      "tool_selected": null,
+      "params": {},
+      "latency_ms": 4026.413917541504,
+      "tool_accuracy": 0.0,
+      "param_accuracy": 0.0,
+      "error": "No tool call generated"
+    },
+    {
+      "test_id": "hard_04",
+      "model": "claude-sonnet-4-5-20250929",
+      "success": true,
+      "tool_selected": "get_stock_price",
+      "params": {
+        "symbol": "TSLA"
+      },
+      "latency_ms": 2661.8878841400146,
+      "tool_accuracy": 1.0,
+      "param_accuracy": 1.0,
+      "error": null
+    },
+    {
+      "test_id": "hard_05",
+      "model": "claude-sonnet-4-5-20250929",
+      "success": false,
+      "tool_selected": null,
+      "params": {},
+      "latency_ms": 4012.0413303375244,
+      "tool_accuracy": 0.0,
+      "param_accuracy": 0.0,
+      "error": "No tool call generated"
+    }
+  ]
+}
